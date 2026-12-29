@@ -120,3 +120,7 @@ this option, glass, disco and negative use plain colours.
 - Refraction, grabbing and hotkeys are Windows only (refraction needs Windows 10
   2004 or later). Other systems get the tray menu and plain colours; untested.
 - If it stutters with several cubes, use fewer or smaller ones.
+
+## License
+
+[MIT](LICENSE)
